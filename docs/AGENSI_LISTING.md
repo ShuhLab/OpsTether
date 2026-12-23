@@ -1,6 +1,6 @@
 # Agensi listing — OpsTether Linux Operations (free)
 
-> Agensi submission confirmed 17 November 2026; status **Pending Review**, not approved or publicly live. No final safety-scan result was displayed at submission.
+> Agensi submission confirmed 17 November 2026. **Public listing verified 23 December 2026:** https://www.agensi.io/skills/opstether-linux-operations. The originally submitted ZIP and checklist below are retained for historical reference; later updates remain subject to marketplace review.
 > Current ZIP: https://opstether.m2g.pro/downloads/opstether-linux-ops-agensi-1.1.0.zip
 > Latest **prepared** Agensi ZIP (may be newer than the reviewed version): https://opstether.m2g.pro/downloads/opstether-linux-ops-agensi-latest.zip
 > Agensi buyers automatically load the latest **approved** version; the creator submits higher-version ZIP updates to this same listing, subject to review. See [auto-update workflow](AUTO_UPDATE.md).
@@ -79,7 +79,7 @@ The test was run against an OpsTether account with **one authorized online Linux
 - [ ] Logo upload status not independently verified in listing detail
 - [ ] Pricing = Free; needs-access-to = OpsTether MCP
 - [x] 17 Nov 2026: submitted successfully; Agensi dashboard shows `1 Pending`, `0 Live`, status `Pending Review / In review`
-- [ ] Agensi listing publicly approved (awaiting review)
+- [x] 23 Dec 2026: public listing verified at https://www.agensi.io/skills/opstether-linux-operations.
 
 **Submission page:** https://www.agensi.io/dashboard/submit
 
